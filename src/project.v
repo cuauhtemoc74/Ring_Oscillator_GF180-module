@@ -36,7 +36,7 @@ module tt_um_Ring_Oscillator_GF180 (
 	wire _unused = &{ui_in [7:1], uio_in[7:0], ena, clk, rst_n, 1'b0};
 
 // Top Instance	
-    Ring_Oscillator_NOT #(.N(3) ) RO_NOT_ins (.en(ui_in [0]), .RO_out(uo_out [0]) );
+    Ring_Oscillator_GF180 #(.N(3) ) RO_NOT_ins (.en(ui_in [0]), .RO_out(uo_out [0]) );
         
     
 endmodule
